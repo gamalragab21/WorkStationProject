@@ -1,0 +1,4 @@
+<resources>
+    <string name="error_io_unexpected_message">UnExpected error occurs</string>
+    <string name="error_unexpected_message">UnExpected error</string>
+</resources>

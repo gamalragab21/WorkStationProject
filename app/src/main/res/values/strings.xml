@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">WorkStationExampleApp</string>
+    <string name="no_data_found">No Data Found</string>
+    <string name="error">ERROR</string>
+    <string name="session_expired">Session Expired</string>
+    <string name="ok">OK</string>
+    <string name="connection_error_title">Connection Error</string>
+    <string name="unauthorized_title">Unauthorized</string>
+    <string name="invalid_inputs">Invalid Data</string>
+    <string name="retry_button">Retry</string>
+</resources>
